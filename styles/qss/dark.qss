@@ -1,0 +1,67 @@
+QMainWindow {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+QMessageBox {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+/*!* MENU BAR *!*/
+/*QMenuBar {*/
+/*    background-color: #2b2b2b;*/
+/*    color: #ffffff;*/
+/*}*/
+
+/*QMenuBar::item {*/
+/*    padding: 5px 10px;*/
+/*    background: transparent;*/
+/*    color: #ffffff;*/
+/*}*/
+
+/*QMenuBar::item:selected {*/
+/*    background-color: #404040;*/
+/*}*/
+
+/*!* MENU DROPLIST *!*/
+/*QMenu {*/
+/*    background-color: #404040;*/
+/*    color: #ffffff;*/
+/*    border: 1px solid #555;*/
+/*}*/
+
+/*QMenu::item {*/
+/*    padding: 5px 20px;*/
+/*    color: #ffffff;*/
+/*}*/
+
+/*QMenu::item:selected {*/
+/*    background-color: #555;*/
+/*}*/
+
+QStatusBar {
+    color: #ffffff;
+}
+
+QLabel, QCheckBox {
+    color: #ffffff;
+}
+
+QPushButton, QLineEdit, QLCDNumber {
+    background-color: #404040;
+    color: #ffffff;
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+/*QCheckBox::indicator {*/
+/*    width: 15px; height: 15px;*/
+/*    border-radius: 5px;*/
+/*    border: 1px solid #666;*/
+/*}*/
+
+/*QCheckBox::indicator:checked {*/
+/*    background-color: #4CAF50;*/
+/*}*/

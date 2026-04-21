@@ -1,0 +1,26 @@
+QMainWindow {
+    background-color: #f5f5f5;
+    color: #333333;
+}
+
+QLabel, QCheckBox {
+    color: #333333;
+}
+
+QPushButton, QLineEdit, QLCDNumber {
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+/*QCheckBox::indicator {*/
+/*    width: 15px; height: 15px;*/
+/*    border-radius: 5px;*/
+/*    border: 1px solid #666;*/
+/*}*/
+
+/*QCheckBox::indicator:checked {*/
+/*    background-color: #4CAF50;*/
+/*}*/
